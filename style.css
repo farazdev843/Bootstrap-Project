@@ -1,0 +1,84 @@
+#Contact{
+    background-color: rgb(158, 16, 158);
+    color: white;
+}
+#banner{
+    background-image: url(images/BG.jpg);
+    background-size: cover;
+    background-repeat: no-repeat;
+    max-width:100%;
+    height: auto;
+    overflow: hidden;
+}
+
+
+.count-title {
+    font-size: 50px;
+    font-weight: normal;
+    margin-top: 10px;
+    margin-bottom: 0;
+	  text-align: center;
+	  font-weight: bold;
+    color: #fff;
+}
+
+.stats-text {
+    font-size: 15px;
+    font-weight: normal;
+    margin-top: 15px;
+    margin-bottom: 0;
+    text-align: center;
+	  color: #fff;
+	  text-transform: uppercase;
+	  font-weight: bold;
+}
+
+.stats-line-black {
+	margin: 12px auto 0;
+    width: 55px;
+    height: 2px;
+    background-color: #fff;
+}
+.stats-icon {
+	  font-size: 35px;
+	  margin: 0 auto;
+    float: none;
+    display: table;
+    color: #fff;
+}
+
+@media (max-width: 992px) {
+	.counter {
+		margin-bottom: 40px;
+	}
+}
+.main-1{
+    position: relative;
+}
+.main-2{
+    position: absolute;
+    top: 75% !important;
+}
+.custom-card {
+  width: 100%;
+}
+
+@media (min-width: 992px) {
+  .custom-card {
+    width: 75%;
+  }
+}
+#Portflio{
+    background-image: url(images/unsplash_C5DLhUkEWfM.png);
+    background-size: cover;
+    background-position: center;
+    padding-top: 100px;
+    padding-bottom: 100px;
+}
+#Experience{
+    border-left: 4px solid purple;
+}
+#footer{
+    background-color:#091e32;
+    padding: 100px;
+}
