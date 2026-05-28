@@ -1,2 +1,2 @@
 # Bootstrap-Project
-Bootstrap project for practice
+Portflio website with bootstrap
